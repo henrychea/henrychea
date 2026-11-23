@@ -17,19 +17,19 @@
   <rect x="40" y="38" width="7" height="7" fill="#facc15"/>
   <text x="54" y="46" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#9a9078">SYS.LANGS // PUBLIC_REPOS</text>
   <text x="450" y="46" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#facc15">BY BYTES</text>
-  <rect x="24" y="64" width="138.0084925933633" height="20" fill="#facc15"/><rect x="163.0084925933633" y="64" width="115.35582805343708" height="20" fill="#ef4444"/><rect x="279.36432064680037" y="64" width="77.87014902585383" height="20" fill="#9a9078"/><rect x="358.2344696726542" y="64" width="67.5491722675277" height="20" fill="#e5e1e4"/><rect x="426.7836419401819" y="64" width="16.922687081886536" height="20" fill="#6c5700"/><rect x="444.7063290220684" y="64" width="20.29367097793158" height="20" fill="#ffb3ad"/>
+  <rect x="24" y="64" width="134.72864111731772" height="20" fill="#facc15"/><rect x="159.72864111731772" y="64" width="123.03146897048445" height="20" fill="#ef4444"/><rect x="283.76011008780216" y="64" width="76.01704548207218" height="20" fill="#9a9078"/><rect x="360.77715556987437" y="64" width="65.93178113085058" height="20" fill="#e5e1e4"/><rect x="427.70893670072496" y="64" width="16.49980823050451" height="20" fill="#6c5700"/><rect x="445.2087449312295" y="64" width="19.79125506877056" height="20" fill="#ffb3ad"/>
   <rect x="24" y="107" width="8" height="8" fill="#facc15"/>
       <text x="40" y="116" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#e5e1e4">HTML</text>
-      <text x="466" y="116" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">31.4%</text><rect x="24" y="129" width="8" height="8" fill="#ef4444"/>
+      <text x="466" y="116" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">30.7%</text><rect x="24" y="129" width="8" height="8" fill="#ef4444"/>
       <text x="40" y="138" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#e5e1e4">TypeScript</text>
-      <text x="466" y="138" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">26.3%</text><rect x="24" y="151" width="8" height="8" fill="#9a9078"/>
+      <text x="466" y="138" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">28.1%</text><rect x="24" y="151" width="8" height="8" fill="#9a9078"/>
       <text x="40" y="160" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#e5e1e4">CSS</text>
-      <text x="466" y="160" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">17.8%</text><rect x="24" y="173" width="8" height="8" fill="#e5e1e4"/>
+      <text x="466" y="160" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">17.4%</text><rect x="24" y="173" width="8" height="8" fill="#e5e1e4"/>
       <text x="40" y="182" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#e5e1e4">Rust</text>
-      <text x="466" y="182" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">15.5%</text><rect x="24" y="195" width="8" height="8" fill="#6c5700"/>
+      <text x="466" y="182" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">15.1%</text><rect x="24" y="195" width="8" height="8" fill="#6c5700"/>
       <text x="40" y="204" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#e5e1e4">Lua</text>
-      <text x="466" y="204" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">4.1%</text><rect x="24" y="217" width="8" height="8" fill="#ffb3ad"/>
+      <text x="466" y="204" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">4.0%</text><rect x="24" y="217" width="8" height="8" fill="#ffb3ad"/>
       <text x="40" y="226" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#e5e1e4">Other</text>
-      <text x="466" y="226" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">4.8%</text>
-  <text x="24" y="272" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" letter-spacing="0.8" fill="#9a9078">SYNCED 2026-11-22 · 19 PUBLIC REPOS</text>
+      <text x="466" y="226" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#9a9078">4.7%</text>
+  <text x="24" y="272" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" letter-spacing="0.8" fill="#9a9078">SYNCED 2026-11-23 · 19 PUBLIC REPOS</text>
 </svg>
