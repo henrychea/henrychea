@@ -1,68 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Henry Chea, independent developer building side projects in Phnom Penh. Formerly SDK and platform work at IDVerse, GVRN.ai, Tab Next Asia, and SpeakTe.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Henry Chea, Full Stack Engineer, Phnom Penh, remote worldwide: an LED dot-matrix sign">
+  <title>Henry Chea, Full Stack Engineer, Phnom Penh</title>
+  <style>@media (prefers-reduced-motion: reduce) { .sweep { display: none } }</style>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b1b1d" stroke-width="1"/>
+    <pattern id="dots-a" patternUnits="userSpaceOnUse" x="63" y="85" width="18" height="18">
+      <circle cx="9" cy="9" r="5.58" fill="#241f0c"/>
     </pattern>
-    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+    <pattern id="dots-b" patternUnits="userSpaceOnUse" x="145" y="260" width="8" height="8">
+      <circle cx="4" cy="4" r="2.48" fill="#241212"/>
+    </pattern>
+    <pattern id="scan" patternUnits="userSpaceOnUse" width="4" height="4">
+      <rect width="4" height="1.1" fill="#000000" opacity="0.5"/>
+    </pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#facc15" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#facc15" stop-opacity="0.55"/>
-      <stop offset="70%" stop-color="#ef4444" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#facc15" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
     </linearGradient>
+    <filter id="glow" x="-10%" y="-60%" width="120%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow-red" x="-10%" y="-70%" width="120%" height="240%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <clipPath id="clip-a">
+      <rect x="42" y="64" width="1116" height="168"/>
+    </clipPath>
+    <clipPath id="clip-b">
+      <rect x="42" y="246" width="1116" height="84"/>
+    </clipPath>
   </defs>
 
-  <rect width="1000" height="360" fill="#0e0e10"/>
-  <rect width="1000" height="360" fill="url(#grid)"/>
+  <rect width="1200" height="350" fill="#0e0e10"/>
 
-  <!-- frame -->
-  <rect x="32" y="24" width="936" height="312" fill="#131315" stroke="#facc15" stroke-width="1.5"/>
-  <rect x="44" y="36" width="912" height="288" fill="none" stroke="#4d4632" stroke-width="1" opacity="0.7"/>
-  <path d="M 32 56 L 32 24 L 64 24" fill="none" stroke="#ef4444" stroke-width="3"/>
-  <path d="M 968 56 L 968 24 L 936 24" fill="none" stroke="#ef4444" stroke-width="3"/>
-  <path d="M 32 304 L 32 336 L 64 336" fill="none" stroke="#ef4444" stroke-width="3"/>
-  <path d="M 968 304 L 968 336 L 936 336" fill="none" stroke="#ef4444" stroke-width="3"/>
-  <rect x="32" y="24" width="936" height="3" fill="url(#scan)"/>
-
-  <!-- header -->
-  <rect x="60" y="52" width="8" height="8" fill="#facc15"/>
-  <text x="76" y="60" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#9a9078">SYS.PROFILE // HENRY_CHEA</text>
-  <text x="940" y="60" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#facc15">[INDEPENDENT]</text>
-
-  <!-- left -->
-  <text x="68" y="136" font-family="'Space Grotesk', -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="700" letter-spacing="1" fill="#e5e1e4">HENRY CHEA</text>
-  <text x="68" y="178" font-family="'Space Grotesk', -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#facc15">INDEPENDENT DEVELOPER</text>
-  <text x="68" y="206" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" letter-spacing="0.5" fill="#9a9078">building my own products · local-first · open source</text>
-
-  <!-- chips -->
-  <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">
-    <rect x="68" y="228" width="150" height="28" fill="#131315" stroke="#4d4632"/>
-    <text x="80" y="246" fill="#e5e1e4">PHNOM PENH, KH</text>
-    <rect x="226" y="228" width="82" height="28" fill="#131315" stroke="#4d4632"/>
-    <text x="238" y="246" fill="#e5e1e4">REMOTE</text>
-    <rect x="316" y="228" width="96" height="28" fill="#131315" stroke="#facc15" stroke-opacity="0.55"/>
-    <text x="328" y="246" fill="#facc15">MIT / OSS</text>
+  <g fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="square" opacity="0.85">
+    <path d="M14 28V10H32" />
+    <path d="M1186 28V10H1168" />
+    <path d="M14 322V340H32" />
+    <path d="M1186 322V340H1168" />
   </g>
 
-  <text x="68" y="300" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#6f6a5a">FORMERLY  IDVERSE · GVRN.AI · TAB NEXT ASIA · SPEAKTE</text>
+  <text x="40" y="52" font-size="14" font-family="ui-monospace, 'JetBrains Mono', 'DejaVu Sans Mono', Menlo, monospace" letter-spacing="2.2" fill="#a89f80"><tspan lang="km" font-family="'Kantumruy Pro', 'Noto Sans Khmer', sans-serif" letter-spacing="0" font-size="17">ភ្នំពេញ</tspan><tspan> / PHNOM PENH  //  REMOTE WORLDWIDE</tspan></text>
 
-  <!-- terminal -->
-  <rect x="588" y="80" width="340" height="212" fill="#0e0e10" stroke="#4d4632"/>
-  <rect x="588" y="80" width="340" height="26" fill="#1b1b1d" stroke="#4d4632"/>
-  <rect x="600" y="89" width="8" height="8" fill="#ef4444"/>
-  <rect x="614" y="89" width="8" height="8" fill="#facc15"/>
-  <rect x="628" y="89" width="8" height="8" fill="#4d4632"/>
-  <text x="650" y="97" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#9a9078">bash // henry</text>
+  <text x="1160" y="52" text-anchor="end" font-size="12" font-family="ui-monospace, 'JetBrains Mono', 'DejaVu Sans Mono', Menlo, monospace" letter-spacing="2" fill="#6f6a58">11.5564 N  104.9282 E</text>
 
-  <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.3">
-    <text x="604" y="128" fill="#9a9078">$ <tspan fill="#e5e1e4">whoami</tspan></text>
-    <text x="604" y="148" fill="#e5e1e4">henry chea</text>
-    <text x="604" y="172" fill="#9a9078">$ <tspan fill="#e5e1e4">status</tspan></text>
-    <text x="604" y="192" fill="#facc15">independent · side projects</text>
-    <text x="604" y="216" fill="#9a9078">$ <tspan fill="#e5e1e4">now</tspan></text>
-    <text x="604" y="236" fill="#e5e1e4">sunnygen · v2.0.0 · MIT</text>
-    <text x="604" y="260" fill="#9a9078">$ <tspan fill="#e5e1e4">open_to</tspan></text>
-    <text x="604" y="280" fill="#facc15">the right conversations</text>
+  <rect x="40" y="62" width="1120" height="172" fill="#070708" stroke="#2a2a2c" stroke-width="2"/>
+  <g clip-path="url(#clip-a)">
+    <rect x="40" y="62" width="1120" height="172" fill="url(#dots-a)"/>
+    <path d="M72.0 94.0h0M144.0 94.0h0M72.0 112.0h0M144.0 112.0h0M72.0 130.0h0M144.0 130.0h0M72.0 148.0h0M90.0 148.0h0M108.0 148.0h0M126.0 148.0h0M144.0 148.0h0M72.0 166.0h0M144.0 166.0h0M72.0 184.0h0M144.0 184.0h0M72.0 202.0h0M144.0 202.0h0M180.0 94.0h0M198.0 94.0h0M216.0 94.0h0M234.0 94.0h0M252.0 94.0h0M180.0 112.0h0M180.0 130.0h0M180.0 148.0h0M198.0 148.0h0M216.0 148.0h0M234.0 148.0h0M180.0 166.0h0M180.0 184.0h0M180.0 202.0h0M198.0 202.0h0M216.0 202.0h0M234.0 202.0h0M252.0 202.0h0M288.0 94.0h0M360.0 94.0h0M288.0 112.0h0M306.0 112.0h0M360.0 112.0h0M288.0 130.0h0M324.0 130.0h0M360.0 130.0h0M288.0 148.0h0M342.0 148.0h0M360.0 148.0h0M288.0 166.0h0M360.0 166.0h0M288.0 184.0h0M360.0 184.0h0M288.0 202.0h0M360.0 202.0h0M396.0 94.0h0M414.0 94.0h0M432.0 94.0h0M450.0 94.0h0M396.0 112.0h0M468.0 112.0h0M396.0 130.0h0M468.0 130.0h0M396.0 148.0h0M414.0 148.0h0M432.0 148.0h0M450.0 148.0h0M396.0 166.0h0M432.0 166.0h0M396.0 184.0h0M450.0 184.0h0M396.0 202.0h0M468.0 202.0h0M504.0 94.0h0M576.0 94.0h0M504.0 112.0h0M576.0 112.0h0M522.0 130.0h0M558.0 130.0h0M540.0 148.0h0M540.0 166.0h0M540.0 184.0h0M540.0 202.0h0M738.0 94.0h0M756.0 94.0h0M774.0 94.0h0M720.0 112.0h0M792.0 112.0h0M720.0 130.0h0M720.0 148.0h0M720.0 166.0h0M720.0 184.0h0M792.0 184.0h0M738.0 202.0h0M756.0 202.0h0M774.0 202.0h0M828.0 94.0h0M900.0 94.0h0M828.0 112.0h0M900.0 112.0h0M828.0 130.0h0M900.0 130.0h0M828.0 148.0h0M846.0 148.0h0M864.0 148.0h0M882.0 148.0h0M900.0 148.0h0M828.0 166.0h0M900.0 166.0h0M828.0 184.0h0M900.0 184.0h0M828.0 202.0h0M900.0 202.0h0M936.0 94.0h0M954.0 94.0h0M972.0 94.0h0M990.0 94.0h0M1008.0 94.0h0M936.0 112.0h0M936.0 130.0h0M936.0 148.0h0M954.0 148.0h0M972.0 148.0h0M990.0 148.0h0M936.0 166.0h0M936.0 184.0h0M936.0 202.0h0M954.0 202.0h0M972.0 202.0h0M990.0 202.0h0M1008.0 202.0h0M1062.0 94.0h0M1080.0 94.0h0M1098.0 94.0h0M1044.0 112.0h0M1116.0 112.0h0M1044.0 130.0h0M1116.0 130.0h0M1044.0 148.0h0M1062.0 148.0h0M1080.0 148.0h0M1098.0 148.0h0M1116.0 148.0h0M1044.0 166.0h0M1116.0 166.0h0M1044.0 184.0h0M1116.0 184.0h0M1044.0 202.0h0M1116.0 202.0h0" fill="none" stroke="#facc15" stroke-width="11.16" stroke-linecap="round" opacity="0.55" filter="url(#glow)"/>
+    <path d="M72.0 94.0h0M144.0 94.0h0M72.0 112.0h0M144.0 112.0h0M72.0 130.0h0M144.0 130.0h0M72.0 148.0h0M90.0 148.0h0M108.0 148.0h0M126.0 148.0h0M144.0 148.0h0M72.0 166.0h0M144.0 166.0h0M72.0 184.0h0M144.0 184.0h0M72.0 202.0h0M144.0 202.0h0M180.0 94.0h0M198.0 94.0h0M216.0 94.0h0M234.0 94.0h0M252.0 94.0h0M180.0 112.0h0M180.0 130.0h0M180.0 148.0h0M198.0 148.0h0M216.0 148.0h0M234.0 148.0h0M180.0 166.0h0M180.0 184.0h0M180.0 202.0h0M198.0 202.0h0M216.0 202.0h0M234.0 202.0h0M252.0 202.0h0M288.0 94.0h0M360.0 94.0h0M288.0 112.0h0M306.0 112.0h0M360.0 112.0h0M288.0 130.0h0M324.0 130.0h0M360.0 130.0h0M288.0 148.0h0M342.0 148.0h0M360.0 148.0h0M288.0 166.0h0M360.0 166.0h0M288.0 184.0h0M360.0 184.0h0M288.0 202.0h0M360.0 202.0h0M396.0 94.0h0M414.0 94.0h0M432.0 94.0h0M450.0 94.0h0M396.0 112.0h0M468.0 112.0h0M396.0 130.0h0M468.0 130.0h0M396.0 148.0h0M414.0 148.0h0M432.0 148.0h0M450.0 148.0h0M396.0 166.0h0M432.0 166.0h0M396.0 184.0h0M450.0 184.0h0M396.0 202.0h0M468.0 202.0h0M504.0 94.0h0M576.0 94.0h0M504.0 112.0h0M576.0 112.0h0M522.0 130.0h0M558.0 130.0h0M540.0 148.0h0M540.0 166.0h0M540.0 184.0h0M540.0 202.0h0M738.0 94.0h0M756.0 94.0h0M774.0 94.0h0M720.0 112.0h0M792.0 112.0h0M720.0 130.0h0M720.0 148.0h0M720.0 166.0h0M720.0 184.0h0M792.0 184.0h0M738.0 202.0h0M756.0 202.0h0M774.0 202.0h0M828.0 94.0h0M900.0 94.0h0M828.0 112.0h0M900.0 112.0h0M828.0 130.0h0M900.0 130.0h0M828.0 148.0h0M846.0 148.0h0M864.0 148.0h0M882.0 148.0h0M900.0 148.0h0M828.0 166.0h0M900.0 166.0h0M828.0 184.0h0M900.0 184.0h0M828.0 202.0h0M900.0 202.0h0M936.0 94.0h0M954.0 94.0h0M972.0 94.0h0M990.0 94.0h0M1008.0 94.0h0M936.0 112.0h0M936.0 130.0h0M936.0 148.0h0M954.0 148.0h0M972.0 148.0h0M990.0 148.0h0M936.0 166.0h0M936.0 184.0h0M936.0 202.0h0M954.0 202.0h0M972.0 202.0h0M990.0 202.0h0M1008.0 202.0h0M1062.0 94.0h0M1080.0 94.0h0M1098.0 94.0h0M1044.0 112.0h0M1116.0 112.0h0M1044.0 130.0h0M1116.0 130.0h0M1044.0 148.0h0M1062.0 148.0h0M1080.0 148.0h0M1098.0 148.0h0M1116.0 148.0h0M1044.0 166.0h0M1116.0 166.0h0M1044.0 184.0h0M1116.0 184.0h0M1044.0 202.0h0M1116.0 202.0h0" fill="none" stroke="#facc15" stroke-width="11.16" stroke-linecap="round"/>
+    <rect x="40" y="62" width="1120" height="172" fill="url(#scan)"/>
+    <rect class="sweep" x="40" y="-30" width="1120" height="30" fill="url(#sweep)">
+      <animateTransform attributeName="transform" type="translate" values="0 66; 0 292" dur="9s" repeatCount="indefinite"/>
+    </rect>
   </g>
+  <rect x="49" y="71" width="3.4" height="3.4" fill="#4d4632"/><rect x="1147.6" y="71" width="3.4" height="3.4" fill="#4d4632"/><rect x="49" y="221.6" width="3.4" height="3.4" fill="#4d4632"/><rect x="1147.6" y="221.6" width="3.4" height="3.4" fill="#4d4632"/>
 
-  <rect x="32" y="333" width="936" height="3" fill="url(#scan)"/>
+  <rect x="40" y="244" width="1120" height="88" fill="#070708" stroke="#2a2a2c" stroke-width="2"/>
+  <g clip-path="url(#clip-b)">
+    <rect x="40" y="244" width="1120" height="88" fill="url(#dots-b)"/>
+    <path d="M149.0 264.0h0M157.0 264.0h0M165.0 264.0h0M173.0 264.0h0M181.0 264.0h0M149.0 272.0h0M149.0 280.0h0M149.0 288.0h0M157.0 288.0h0M165.0 288.0h0M173.0 288.0h0M149.0 296.0h0M149.0 304.0h0M149.0 312.0h0M197.0 264.0h0M229.0 264.0h0M197.0 272.0h0M229.0 272.0h0M197.0 280.0h0M229.0 280.0h0M197.0 288.0h0M229.0 288.0h0M197.0 296.0h0M229.0 296.0h0M197.0 304.0h0M229.0 304.0h0M205.0 312.0h0M213.0 312.0h0M221.0 312.0h0M245.0 264.0h0M245.0 272.0h0M245.0 280.0h0M245.0 288.0h0M245.0 296.0h0M245.0 304.0h0M245.0 312.0h0M253.0 312.0h0M261.0 312.0h0M269.0 312.0h0M277.0 312.0h0M293.0 264.0h0M293.0 272.0h0M293.0 280.0h0M293.0 288.0h0M293.0 296.0h0M293.0 304.0h0M293.0 312.0h0M301.0 312.0h0M309.0 312.0h0M317.0 312.0h0M325.0 312.0h0M397.0 264.0h0M405.0 264.0h0M413.0 264.0h0M421.0 264.0h0M389.0 272.0h0M389.0 280.0h0M397.0 288.0h0M405.0 288.0h0M413.0 288.0h0M421.0 296.0h0M421.0 304.0h0M389.0 312.0h0M397.0 312.0h0M405.0 312.0h0M413.0 312.0h0M437.0 264.0h0M445.0 264.0h0M453.0 264.0h0M461.0 264.0h0M469.0 264.0h0M453.0 272.0h0M453.0 280.0h0M453.0 288.0h0M453.0 296.0h0M453.0 304.0h0M453.0 312.0h0M493.0 264.0h0M501.0 264.0h0M509.0 264.0h0M485.0 272.0h0M517.0 272.0h0M485.0 280.0h0M517.0 280.0h0M485.0 288.0h0M493.0 288.0h0M501.0 288.0h0M509.0 288.0h0M517.0 288.0h0M485.0 296.0h0M517.0 296.0h0M485.0 304.0h0M517.0 304.0h0M485.0 312.0h0M517.0 312.0h0M541.0 264.0h0M549.0 264.0h0M557.0 264.0h0M533.0 272.0h0M565.0 272.0h0M533.0 280.0h0M533.0 288.0h0M533.0 296.0h0M533.0 304.0h0M565.0 304.0h0M541.0 312.0h0M549.0 312.0h0M557.0 312.0h0M581.0 264.0h0M613.0 264.0h0M581.0 272.0h0M605.0 272.0h0M581.0 280.0h0M597.0 280.0h0M581.0 288.0h0M589.0 288.0h0M581.0 296.0h0M597.0 296.0h0M581.0 304.0h0M605.0 304.0h0M581.0 312.0h0M613.0 312.0h0M677.0 264.0h0M685.0 264.0h0M693.0 264.0h0M701.0 264.0h0M709.0 264.0h0M677.0 272.0h0M677.0 280.0h0M677.0 288.0h0M685.0 288.0h0M693.0 288.0h0M701.0 288.0h0M677.0 296.0h0M677.0 304.0h0M677.0 312.0h0M685.0 312.0h0M693.0 312.0h0M701.0 312.0h0M709.0 312.0h0M725.0 264.0h0M757.0 264.0h0M725.0 272.0h0M733.0 272.0h0M757.0 272.0h0M725.0 280.0h0M741.0 280.0h0M757.0 280.0h0M725.0 288.0h0M749.0 288.0h0M757.0 288.0h0M725.0 296.0h0M757.0 296.0h0M725.0 304.0h0M757.0 304.0h0M725.0 312.0h0M757.0 312.0h0M781.0 264.0h0M789.0 264.0h0M797.0 264.0h0M773.0 272.0h0M805.0 272.0h0M773.0 280.0h0M773.0 288.0h0M789.0 288.0h0M797.0 288.0h0M805.0 288.0h0M773.0 296.0h0M805.0 296.0h0M773.0 304.0h0M805.0 304.0h0M781.0 312.0h0M789.0 312.0h0M797.0 312.0h0M821.0 264.0h0M829.0 264.0h0M837.0 264.0h0M845.0 264.0h0M853.0 264.0h0M837.0 272.0h0M837.0 280.0h0M837.0 288.0h0M837.0 296.0h0M837.0 304.0h0M821.0 312.0h0M829.0 312.0h0M837.0 312.0h0M845.0 312.0h0M853.0 312.0h0M869.0 264.0h0M901.0 264.0h0M869.0 272.0h0M877.0 272.0h0M901.0 272.0h0M869.0 280.0h0M885.0 280.0h0M901.0 280.0h0M869.0 288.0h0M893.0 288.0h0M901.0 288.0h0M869.0 296.0h0M901.0 296.0h0M869.0 304.0h0M901.0 304.0h0M869.0 312.0h0M901.0 312.0h0M917.0 264.0h0M925.0 264.0h0M933.0 264.0h0M941.0 264.0h0M949.0 264.0h0M917.0 272.0h0M917.0 280.0h0M917.0 288.0h0M925.0 288.0h0M933.0 288.0h0M941.0 288.0h0M917.0 296.0h0M917.0 304.0h0M917.0 312.0h0M925.0 312.0h0M933.0 312.0h0M941.0 312.0h0M949.0 312.0h0M965.0 264.0h0M973.0 264.0h0M981.0 264.0h0M989.0 264.0h0M997.0 264.0h0M965.0 272.0h0M965.0 280.0h0M965.0 288.0h0M973.0 288.0h0M981.0 288.0h0M989.0 288.0h0M965.0 296.0h0M965.0 304.0h0M965.0 312.0h0M973.0 312.0h0M981.0 312.0h0M989.0 312.0h0M997.0 312.0h0M1013.0 264.0h0M1021.0 264.0h0M1029.0 264.0h0M1037.0 264.0h0M1013.0 272.0h0M1045.0 272.0h0M1013.0 280.0h0M1045.0 280.0h0M1013.0 288.0h0M1021.0 288.0h0M1029.0 288.0h0M1037.0 288.0h0M1013.0 296.0h0M1029.0 296.0h0M1013.0 304.0h0M1037.0 304.0h0M1013.0 312.0h0M1045.0 312.0h0" fill="none" stroke="#ef4444" stroke-width="4.96" stroke-linecap="round" opacity="0.6" filter="url(#glow-red)"/>
+    <path d="M149.0 264.0h0M157.0 264.0h0M165.0 264.0h0M173.0 264.0h0M181.0 264.0h0M149.0 272.0h0M149.0 280.0h0M149.0 288.0h0M157.0 288.0h0M165.0 288.0h0M173.0 288.0h0M149.0 296.0h0M149.0 304.0h0M149.0 312.0h0M197.0 264.0h0M229.0 264.0h0M197.0 272.0h0M229.0 272.0h0M197.0 280.0h0M229.0 280.0h0M197.0 288.0h0M229.0 288.0h0M197.0 296.0h0M229.0 296.0h0M197.0 304.0h0M229.0 304.0h0M205.0 312.0h0M213.0 312.0h0M221.0 312.0h0M245.0 264.0h0M245.0 272.0h0M245.0 280.0h0M245.0 288.0h0M245.0 296.0h0M245.0 304.0h0M245.0 312.0h0M253.0 312.0h0M261.0 312.0h0M269.0 312.0h0M277.0 312.0h0M293.0 264.0h0M293.0 272.0h0M293.0 280.0h0M293.0 288.0h0M293.0 296.0h0M293.0 304.0h0M293.0 312.0h0M301.0 312.0h0M309.0 312.0h0M317.0 312.0h0M325.0 312.0h0M397.0 264.0h0M405.0 264.0h0M413.0 264.0h0M421.0 264.0h0M389.0 272.0h0M389.0 280.0h0M397.0 288.0h0M405.0 288.0h0M413.0 288.0h0M421.0 296.0h0M421.0 304.0h0M389.0 312.0h0M397.0 312.0h0M405.0 312.0h0M413.0 312.0h0M437.0 264.0h0M445.0 264.0h0M453.0 264.0h0M461.0 264.0h0M469.0 264.0h0M453.0 272.0h0M453.0 280.0h0M453.0 288.0h0M453.0 296.0h0M453.0 304.0h0M453.0 312.0h0M493.0 264.0h0M501.0 264.0h0M509.0 264.0h0M485.0 272.0h0M517.0 272.0h0M485.0 280.0h0M517.0 280.0h0M485.0 288.0h0M493.0 288.0h0M501.0 288.0h0M509.0 288.0h0M517.0 288.0h0M485.0 296.0h0M517.0 296.0h0M485.0 304.0h0M517.0 304.0h0M485.0 312.0h0M517.0 312.0h0M541.0 264.0h0M549.0 264.0h0M557.0 264.0h0M533.0 272.0h0M565.0 272.0h0M533.0 280.0h0M533.0 288.0h0M533.0 296.0h0M533.0 304.0h0M565.0 304.0h0M541.0 312.0h0M549.0 312.0h0M557.0 312.0h0M581.0 264.0h0M613.0 264.0h0M581.0 272.0h0M605.0 272.0h0M581.0 280.0h0M597.0 280.0h0M581.0 288.0h0M589.0 288.0h0M581.0 296.0h0M597.0 296.0h0M581.0 304.0h0M605.0 304.0h0M581.0 312.0h0M613.0 312.0h0M677.0 264.0h0M685.0 264.0h0M693.0 264.0h0M701.0 264.0h0M709.0 264.0h0M677.0 272.0h0M677.0 280.0h0M677.0 288.0h0M685.0 288.0h0M693.0 288.0h0M701.0 288.0h0M677.0 296.0h0M677.0 304.0h0M677.0 312.0h0M685.0 312.0h0M693.0 312.0h0M701.0 312.0h0M709.0 312.0h0M725.0 264.0h0M757.0 264.0h0M725.0 272.0h0M733.0 272.0h0M757.0 272.0h0M725.0 280.0h0M741.0 280.0h0M757.0 280.0h0M725.0 288.0h0M749.0 288.0h0M757.0 288.0h0M725.0 296.0h0M757.0 296.0h0M725.0 304.0h0M757.0 304.0h0M725.0 312.0h0M757.0 312.0h0M781.0 264.0h0M789.0 264.0h0M797.0 264.0h0M773.0 272.0h0M805.0 272.0h0M773.0 280.0h0M773.0 288.0h0M789.0 288.0h0M797.0 288.0h0M805.0 288.0h0M773.0 296.0h0M805.0 296.0h0M773.0 304.0h0M805.0 304.0h0M781.0 312.0h0M789.0 312.0h0M797.0 312.0h0M821.0 264.0h0M829.0 264.0h0M837.0 264.0h0M845.0 264.0h0M853.0 264.0h0M837.0 272.0h0M837.0 280.0h0M837.0 288.0h0M837.0 296.0h0M837.0 304.0h0M821.0 312.0h0M829.0 312.0h0M837.0 312.0h0M845.0 312.0h0M853.0 312.0h0M869.0 264.0h0M901.0 264.0h0M869.0 272.0h0M877.0 272.0h0M901.0 272.0h0M869.0 280.0h0M885.0 280.0h0M901.0 280.0h0M869.0 288.0h0M893.0 288.0h0M901.0 288.0h0M869.0 296.0h0M901.0 296.0h0M869.0 304.0h0M901.0 304.0h0M869.0 312.0h0M901.0 312.0h0M917.0 264.0h0M925.0 264.0h0M933.0 264.0h0M941.0 264.0h0M949.0 264.0h0M917.0 272.0h0M917.0 280.0h0M917.0 288.0h0M925.0 288.0h0M933.0 288.0h0M941.0 288.0h0M917.0 296.0h0M917.0 304.0h0M917.0 312.0h0M925.0 312.0h0M933.0 312.0h0M941.0 312.0h0M949.0 312.0h0M965.0 264.0h0M973.0 264.0h0M981.0 264.0h0M989.0 264.0h0M997.0 264.0h0M965.0 272.0h0M965.0 280.0h0M965.0 288.0h0M973.0 288.0h0M981.0 288.0h0M989.0 288.0h0M965.0 296.0h0M965.0 304.0h0M965.0 312.0h0M973.0 312.0h0M981.0 312.0h0M989.0 312.0h0M997.0 312.0h0M1013.0 264.0h0M1021.0 264.0h0M1029.0 264.0h0M1037.0 264.0h0M1013.0 272.0h0M1045.0 272.0h0M1013.0 280.0h0M1045.0 280.0h0M1013.0 288.0h0M1021.0 288.0h0M1029.0 288.0h0M1037.0 288.0h0M1013.0 296.0h0M1029.0 296.0h0M1013.0 304.0h0M1037.0 304.0h0M1013.0 312.0h0M1045.0 312.0h0" fill="none" stroke="#ef4444" stroke-width="4.96" stroke-linecap="round"/>
+    <rect x="40" y="244" width="1120" height="88" fill="url(#scan)"/>
+  </g>
+  <rect x="49" y="253" width="3.4" height="3.4" fill="#4d4632"/><rect x="1147.6" y="253" width="3.4" height="3.4" fill="#4d4632"/><rect x="49" y="319.6" width="3.4" height="3.4" fill="#4d4632"/><rect x="1147.6" y="319.6" width="3.4" height="3.4" fill="#4d4632"/>
 </svg>

@@ -1,0 +1,36 @@
+name: Sync projects from henrychea.com
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [portfolio-updated]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Test sync script
+        run: node --test scripts/
+      - name: Sync README tables
+        run: node scripts/sync.mjs
+      - name: Commit and push when the README changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          BOT_EMAIL="41898283+github-actions[bot]@users.noreply.github.com"
+          git config user.email "$BOT_EMAIL"
+          git add README.md
+          git commit -m "chore: sync projects from henrychea.com"
+          git push
