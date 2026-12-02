@@ -110,12 +110,11 @@ The short version of where the experience comes from: years of shipping for othe
 | Project | Stack | What it is |
 |---------|-------|------------|
 | [**OKPaid**](https://okpaid.io) | Turborepo, Hono.js, SolidStart, PostgreSQL, Tailwind CSS, Cloudflare Workers | I built this one solo: a mobile-first point-of-sale platform for small and medium businesses. Barcode lookup through Open Food Facts fills in products as you scan, a second screen doubles as the customer kiosk, inventory alerts fire before stock runs out, and KHQR payments cover ABA, ACLEDA and WING. |
-| [**BuyNonStop**](https://buynonstop.store) | TanStack Router, React, Cloudflare Workers, PostgreSQL, Tailwind CSS | Storefront I built for women's fashion, shoes, accessories, electronics and household goods, running on TanStack Router and Postgres over Cloudflare Workers. |
 | [**Quick Khmer**](https://qkk.henrychea.com/) | SwiftUI, iOS Keyboard Extension, App Store | I shipped an iOS keyboard that turns typed Latin into Khmer as you go. It suggests the word you want, keeps your own key mappings, stacks as you type, and runs the dictionary on the device. |
+| [**BuyNonStop**](https://buynonstop.store) | TanStack Router, React, Cloudflare Workers, PostgreSQL, Tailwind CSS | Storefront I built for women's fashion, shoes, accessories, electronics and household goods, running on TanStack Router and Postgres over Cloudflare Workers. |
 | [**Gling.ai**](https://gling.ai) | Electron, Solid.js, AI Pipeline | An AI video editor for YouTube creators. I built the timeline scrubber and the subtitle generator that timestamps every line. |
 | [**Lawato**](https://www.eu-startups.com/directory/lawato/) | Next.js, Tailwind CSS, PostgreSQL, PlanetScale | Legal CRM and practice management SaaS. Clients and cases in one place, time logging at your own billing rates, and PDF invoices the moment you need them. |
 | **SpeakTe** | React, Node.js | An English-speaking practice platform for Cambodians. I co-founded it, led the system architecture, and built the Chrome extension that tracked how well online training worked. |
-| [**Henry Chea Portfolio**](https://henrychea.com) | React, Three.js, TanStack Start, Cloudflare Workers, Tailwind CSS | The site you're on. Live three.js scene in the hero, server-rendered from Cloudflare Workers, set in JetBrains Mono and Space Grotesk. |
 
 <!-- SYNC:selected-projects:end -->
 
@@ -127,11 +126,6 @@ The short version of where the experience comes from: years of shipping for othe
 |---------|-------|------------|
 | [**SunnyGen**](https://github.com/henrychea/SunnyGen) | TypeScript, SQLite | Self-hosted AI image and video generator, open source. Node-based canvas pipelines, avatar lookbooks, FLUX LoRA training, and your own API keys for Sunra.ai, fal.ai or Azure. Local SQLite, no account, no telemetry. |
 | [**dokidoki**](https://github.com/henrychea/dokidoki) | Rust, GPUI | Local-first desktop app and CLI that commits the changes in your git repos with messages written by Claude Code, Codex, OpenCode or pi, then pushes on a schedule. It never force-pushes, scans for secrets before any model call, and gives you dry run and undo. |
-| [**re:Mouse**](https://github.com/henrychea/remouse) | Swift | Free macOS menu-bar app that flips mouse-wheel scrolling while your trackpad and Magic Mouse keep their natural gestures. |
-| [**Henko Image**](https://github.com/henrychea/henko-image) | Tauri, SolidJS | Crop, resize, compress and convert images on any platform. Tauri and SolidJS in a native shell. |
-| [**solidjs-email**](https://github.com/henrychea/solidjs-email) | TypeScript, SolidJS | React Email, but for SolidJS. |
-| [**Leptos GBA Emu**](https://github.com/henrychea/leptos-gba-emu-wasm) | Rust, Leptos, WASM | A Game Boy Advance emulator in Rust and Leptos, compiled to WebAssembly and running in the browser. |
-| [**rusted_snake**](https://github.com/henrychea/rusted_snake) | Rust, GPUI | Razer Synapse-style configurator for OpenRazer devices on Linux, written in Rust with GPUI. |
 
 <!-- SYNC:open-source:end -->
 
